@@ -1,0 +1,23 @@
+/* ========================================
+   Daylog — Design System
+======================================== */
+
+:root {
+    --color-background: #FCF9F3;
+    --color-primary: #1B3A24;
+    --color-text: #222222;
+    --color-muted: #737373;
+    --color-border: #D6D3CC;
+    --color-white: #FFFFFF;
+}
+
+body {
+    background-color: var(--color-background);
+    color: var(--color-text);
+    font-family: Arial, sans-serif;
+}
+
+h1 {
+    color: var(--color-primary);
+}
+
