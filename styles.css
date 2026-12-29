@@ -3,45 +3,115 @@
 ======================================== */
 
 :root {
-    /* Color Palette */
-    --color-background: #FCF9F3;
-    --color-primary: #1B3A24;
-    --color-text: #222222;
-    --color-muted: #737373;
-    --color-border: #D6D3CC;
-    --color-white: #FFFFFF;
+  /* Color Palette */
+  --color-background: #fcf9f3;
+  --color-primary: #1b3a24;
+  --color-text: #222222;
+  --color-muted: #737373;
+  --color-border: #d6d3cc;
+  --color-white: #ffffff;
 
-    /* Typography */
-    --font-heading: "Playfair Display", Georgia, serif;
-    --font-body: "Inter", Arial, sans-serif;
+  /* Typography */
+  --font-heading: "Playfair Display", Georgia, serif;
+  --font-body: "Inter", Arial, sans-serif;
+
+  /* Spacing */
+  --space-xs: 0.25rem;
+  --space-sm: 0.5rem;
+  --space-md: 1rem;
+  --space-lg: 1.5rem;
+  --space-xl: 2rem;
+  --space-2xl: 3rem;
+  --space-3xl: 4rem;
 }
+
+/* =========================
+    Global Styles
+========================= */
 
 body {
-    background-color: var(--color-background);
-    color: var(--color-text);
-    font-family: var(--font-body);
-    font-size: 1rem;
-    font-weight: 400;
-    line-height: 1.6;
+  background-color: var(--color-background);
+  color: var(--color-text);
+  font-family: var(--font-body);
+  font-size: 1rem;
+  font-weight: 400;
+  line-height: 1.6;
+  margin: 0;
 }
 
-h1, h2, h3 {
-    color: var(--color-primary);
-    font-family: var(--font-heading);
-    font-weight: 600;
-    line-height: 1.2;
-    letter-spacing: -0.02em;
+/* =========================
+   typography 
+========================= */
+
+h1,
+h2,
+h3 {
+  color: var(--color-primary);
+  font-family: var(--font-heading);
+  font-weight: 600;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
 }
 
 h1 {
-    font-size: 3rem;
+  font-size: 3rem;
 }
 
 h2 {
-    font-size: 2rem;
+  font-size: 2rem;
 }
 
 h3 {
-    font-size: 1.5rem;
+  font-size: 1.5rem;
 }
 
+/* =========================
+    Site Header
+========================= */
+
+.site-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: var(--space-lg) var(--space-3xl);
+  border-bottom: 1px solid var(--color-border);
+}
+
+.main-nav ul {
+  display: flex;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  gap: var(--space-xl);
+  font-size: 1.125rem;
+}
+
+.main-nav a,
+.logo {
+  text-decoration: none;
+  color: var(--color-primary);
+  font-family: var(--font-heading);
+}
+
+.logo {
+  font-size: 2rem;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+}
+
+.main-nav a {
+  font-weight: 500;
+  text-decoration: underline;
+  text-underline-offset: var(--space-xs);
+  text-decoration-color: transparent;
+  transition: text-decoration-color 0.2s ease;
+}
+
+.main-nav a:hover {
+  text-decoration-color: var(--color-primary);
+}
+
+.site-header a:focus-visible {
+  outline: 2px solid var(--color-primary);
+  outline-offset: var(--space-xs);
+}
